@@ -1,0 +1,5 @@
+2025-12-23 21:48:10,600 - __main__ - INFO - Бот успешно запущен
+2025-12-23 21:48:10,601 - aiogram.dispatcher - INFO - Start polling
+2025-12-23 21:48:10,896 - aiogram.dispatcher - INFO - Run polling for bot @Profor1entation_bot id=8159211312 - 'Prof_bot'
+2025-12-23 21:48:20,286 - aiogram.dispatcher - INFO - Polling stopped for bot @Profor1entation_bot id=8159211312 - 'Prof_bot'
+2025-12-23 21:48:20,288 - aiogram.dispatcher - INFO - Polling stopped
