@@ -533,8 +533,7 @@ async def cmd_about(message: types.Message):
     """
     
     keyboard = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="📱 Наш канал", url="https://t.me/profiguide_news")],
-        [InlineKeyboardButton(text="👨‍💻 GitHub проекта", url="https://github.com")],
+        [InlineKeyboardButton(text="👨‍💻 GitHub проекта", url="https://github.com/adamarabov14571-hue/proekt")],
         [InlineKeyboardButton(text="🔙 Назад", callback_data="back_to_main")]
     ])
     
